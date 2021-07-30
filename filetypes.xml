@@ -3,43 +3,43 @@
     <extensionMap>
       <mapping pattern="20201115_サイボウズ開発スピードを上げる取り組み" type="Markdown" />
       <mapping ext="php" type="Native" />
-      <mapping pattern=".gitattributes" type="PLAIN_TEXT" />
-      <mapping pattern=".bookignore" type="PLAIN_TEXT" />
-      <mapping pattern=".env.production" type="PLAIN_TEXT" />
       <mapping pattern=".db_password" type="PLAIN_TEXT" />
-      <mapping pattern=".envrc" type="PLAIN_TEXT" />
-      <mapping pattern="engineer" type="PLAIN_TEXT" />
-      <mapping pattern=".dockerignore" type="PLAIN_TEXT" />
-      <mapping pattern="staging" type="PLAIN_TEXT" />
-      <mapping pattern="getSubscriptionUrl" type="PLAIN_TEXT" />
-      <mapping pattern=".pryrc" type="PLAIN_TEXT" />
-      <mapping pattern=".env.development" type="PLAIN_TEXT" />
-      <mapping pattern="config" type="PLAIN_TEXT" />
-      <mapping pattern="boolean" type="PLAIN_TEXT" />
-      <mapping pattern="sandbox" type="PLAIN_TEXT" />
-      <mapping pattern=".keep" type="PLAIN_TEXT" />
-      <mapping pattern="dockerfile" type="PLAIN_TEXT" />
-      <mapping pattern="cv_device_graph.xlsx.axlsx" type="PLAIN_TEXT" />
-      <mapping pattern="test" type="PLAIN_TEXT" />
-      <mapping pattern=".terraform-version" type="PLAIN_TEXT" />
-      <mapping pattern="line" type="PLAIN_TEXT" />
-      <mapping pattern=".env.yasumoto" type="PLAIN_TEXT" />
-      <mapping pattern="production" type="PLAIN_TEXT" />
       <mapping pattern="Procfile" type="PLAIN_TEXT" />
-      <mapping pattern=".env.staging" type="PLAIN_TEXT" />
+      <mapping pattern="resolve" type="PLAIN_TEXT" />
+      <mapping pattern=".digdag.config" type="PLAIN_TEXT" />
+      <mapping pattern=".gitattributes" type="PLAIN_TEXT" />
+      <mapping pattern=".keep" type="PLAIN_TEXT" />
+      <mapping pattern=".env.yasumoto" type="PLAIN_TEXT" />
+      <mapping pattern="getSubscriptionUrl" type="PLAIN_TEXT" />
+      <mapping pattern=".env.sample" type="PLAIN_TEXT" />
+      <mapping pattern="startup" type="PLAIN_TEXT" />
       <mapping pattern="indexljs" type="PLAIN_TEXT" />
       <mapping pattern=".docker-env" type="PLAIN_TEXT" />
-      <mapping pattern=".db_password.sample" type="PLAIN_TEXT" />
-      <mapping pattern="resolve" type="PLAIN_TEXT" />
-      <mapping pattern=".env.sample" type="PLAIN_TEXT" />
-      <mapping pattern="aaa" type="PLAIN_TEXT" />
-      <mapping pattern="a" type="PLAIN_TEXT" />
-      <mapping pattern="startup" type="PLAIN_TEXT" />
+      <mapping pattern=".dockerignore" type="PLAIN_TEXT" />
+      <mapping pattern="test" type="PLAIN_TEXT" />
       <mapping pattern=".gitkeep" type="PLAIN_TEXT" />
-      <mapping pattern=".ruby-version" type="PLAIN_TEXT" />
+      <mapping pattern=".envrc" type="PLAIN_TEXT" />
+      <mapping pattern=".env.development" type="PLAIN_TEXT" />
+      <mapping pattern=".env.production" type="PLAIN_TEXT" />
       <mapping pattern=".rubyversion" type="PLAIN_TEXT" />
-      <mapping pattern=".digdag.config" type="PLAIN_TEXT" />
+      <mapping pattern=".ruby-version" type="PLAIN_TEXT" />
+      <mapping pattern="aaa" type="PLAIN_TEXT" />
+      <mapping pattern="production" type="PLAIN_TEXT" />
+      <mapping pattern="line" type="PLAIN_TEXT" />
+      <mapping pattern=".env.staging" type="PLAIN_TEXT" />
       <mapping pattern=".db_host" type="PLAIN_TEXT" />
+      <mapping pattern="cv_device_graph.xlsx.axlsx" type="PLAIN_TEXT" />
+      <mapping pattern=".terraform-version" type="PLAIN_TEXT" />
+      <mapping pattern="staging" type="PLAIN_TEXT" />
+      <mapping pattern="a" type="PLAIN_TEXT" />
+      <mapping pattern=".bookignore" type="PLAIN_TEXT" />
+      <mapping pattern=".pryrc" type="PLAIN_TEXT" />
+      <mapping pattern=".db_password.sample" type="PLAIN_TEXT" />
+      <mapping pattern="dockerfile" type="PLAIN_TEXT" />
+      <mapping pattern="sandbox" type="PLAIN_TEXT" />
+      <mapping pattern="engineer" type="PLAIN_TEXT" />
+      <mapping pattern="boolean" type="PLAIN_TEXT" />
+      <mapping pattern="config" type="PLAIN_TEXT" />
       <mapping ext="forimage" type="PLAIN_TEXT" />
       <mapping ext="config" type="PLAIN_TEXT" />
       <mapping ext="spec" type="PLAIN_TEXT" />
@@ -59,11 +59,6 @@
       <mapping ext="ruby" type="Ruby" />
       <mapping ext="axlsx" type="Ruby" />
       <mapping ext="jb" type="Ruby" />
-      <mapping pattern="tsconfig.e2e.json" type="tsconfig" />
-      <mapping pattern="tsconfig.editor.json" type="tsconfig" />
-      <mapping pattern="tsconfig.spec.json" type="tsconfig" />
-      <mapping pattern="tsconfig.app.json" type="tsconfig" />
-      <mapping pattern="tsconfig.lib.json" type="tsconfig" />
       <removed_mapping ext="csv" approved="true" type="CSV/TSV" />
       <removed_mapping ext="py" approved="true" type="Native" />
       <removed_mapping ext="tsv" approved="true" type="CSV/TSV" />
