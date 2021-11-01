@@ -55,6 +55,7 @@
       <mapping ext="conf" type="PLAIN_TEXT" />
       <mapping ext="enc" type="PLAIN_TEXT" />
       <mapping ext="cnf" type="PLAIN_TEXT" />
+      <mapping ext="plantuml" type="PlantUML file" />
       <mapping pattern="oauths" type="Ruby" />
       <mapping ext="ruby" type="Ruby" />
       <mapping ext="axlsx" type="Ruby" />
