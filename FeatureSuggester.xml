@@ -2,7 +2,6 @@
   <component name="FeatureSuggesterSettings">
     <option name="workingDays">
       <list>
-        <option value="1650494520323" />
         <option value="1650594700905" />
         <option value="1650850033471" />
         <option value="1650933136404" />
@@ -32,6 +31,7 @@
         <option value="1654574662061" />
         <option value="1654735685380" />
         <option value="1654818308454" />
+        <option value="1655017283210" />
       </list>
     </option>
   </component>
