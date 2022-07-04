@@ -1,0 +1,25 @@
+<application>
+  <component name="CodeFoldingSettings">
+    <option name="COLLAPSE_IMPORTS" value="false" />
+    <option name="COLLAPSE_FILE_HEADER" value="false" />
+  </component>
+  <component name="EditorSettings">
+    <option name="USE_SOFT_WRAPS" value="" />
+    <option name="STRIP_TRAILING_SPACES" value="Whole" />
+    <option name="IS_ENSURE_NEWLINE_AT_EOF" value="true" />
+    <option name="IS_WHITESPACES_SHOWN" value="true" />
+    <option name="RENAME_VARIABLES_INPLACE" value="false" />
+  </component>
+  <component name="RubyI18nFoldingSettings">
+    <option name="collapseI18nMessages" value="false" />
+    <option name="COLLAPSE_I18N_MESSAGES" value="false" />
+  </component>
+  <component name="XmlEditorOptions">
+    <option name="tagTreeHighlightingOpacity" value="0" />
+  </component>
+  <component name="XmlFoldingSettings">
+    <option name="COLLAPSE_HTML_STYLE_ATTRIBUTE" value="false" />
+    <option name="COLLAPSE_ENTITIES" value="false" />
+    <option name="COLLAPSE_DATA_URI" value="false" />
+  </component>
+</application>
