@@ -1,6 +1,7 @@
 <application>
   <component name="FileTypeManager" version="18">
     <extensionMap>
+      <mapping pattern="structure_sql_info" type="AUTO_DETECTED" />
       <mapping pattern="20201115_サイボウズ開発スピードを上げる取り組み" type="Markdown" />
       <mapping ext="php" type="Native" />
       <mapping pattern=".db_password" type="PLAIN_TEXT" />
