@@ -16,5 +16,7 @@
     <mask>*.jsx</mask>
     <mask>*.scss</mask>
     <mask>*.rb</mask>
+    <mask>*.yml</mask>
+    <mask>*spec.rb</mask>
   </component>
 </application>
